@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum of Arguments</title>
+</head>
+<body>
+  <h2>Sum of Arguments</h2>
+  <p id="result"></p>
+
+  <script>
+    function sumOfArguments(...args) {
+      return args.reduce((sum, val) => sum + val, 0);
+    }
+
+    const total = sumOfArguments(10, 20, 30, 40);
+
+    document.getElementById("result").innerText =
+      `Sum of Arguments: ${total}`;
+  </script>
+</body>
+</html>
